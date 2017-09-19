@@ -17,7 +17,7 @@ Live templates are awesome and save you a lot of time! I've create a couple of t
 
 
 ### Installation instructions
-1. Download the live [VueTransitionComponent.xml](https://raw.githubusercontent.com/wiki/larsvanbraan/vue-transition-component/asset/configuration/VueTransitionComponent.xml?v=1) file.
+1. Download the live [VueTransitionComponent.xml](https://raw.githubusercontent.com/wiki/larsvanbraam/vue-transition-component/asset/configuration/VueTransitionComponent.xml?v=1) file.
 2. Paste the xml file in the template directory
 	- OSX: `users/{naam}/Library/Preferences/{WebStormVersion}/templates/` 
 	- Windows: `{user}/.{WebStormVersion}/config/templates/`
