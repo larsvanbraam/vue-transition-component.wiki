@@ -1,5 +1,5 @@
 ## Live templates
-Live templates are awesome and save you a lot of time! I've create a couple of them for the functionality included in the vue-transition-component.
+[Live templates](https://www.jetbrains.com/help/webstorm/live-templates.html) are awesome and could save you a lot of time! I've created a couple of them for the vue-transition-component.
 
 ### Included shortcuts
 
@@ -19,7 +19,7 @@ Live templates are awesome and save you a lot of time! I've create a couple of t
 ### Installation instructions
 1. Download the live [VueTransitionComponent.xml](https://raw.githubusercontent.com/wiki/larsvanbraam/vue-transition-component/asset/configuration/VueTransitionComponent.xml?v=1) file.
 2. Paste the xml file in the template directory
-	- OSX: `users/{naam}/Library/Preferences/{WebStormVersion}/templates/` 
+	- OSX: `users/{user}/Library/Preferences/{WebStormVersion}/templates/` 
 	- Windows: `{user}/.{WebStormVersion}/config/templates/`
 3. Restart WebStorm and the new templates should be active
 
