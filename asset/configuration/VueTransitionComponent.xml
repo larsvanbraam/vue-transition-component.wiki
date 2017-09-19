@@ -1,0 +1,47 @@
+<templateSet group="VueTransitionComponent">
+  <template name="tis" value="this.transitionController.addEventListener(TransitionEvent.TRANSITION_IN_START, () =&gt; {&#10;&#9;$END$&#10;});" description="Add a transition in start listener" toReformat="false" toShortenFQNames="true">
+    <context>
+      <option name="JAVA_SCRIPT" value="true" />
+    </context>
+  </template>
+  <template name="tic" value="this.transitionController.addEventListener(TransitionEvent.TRANSITION_IN_COMPLETE, () =&gt; {&#10;&#9;$END&#10;});" description="Add a transition in complete listener" toReformat="false" toShortenFQNames="true">
+    <context>
+      <option name="JAVA_SCRIPT" value="true" />
+    </context>
+  </template>
+  <template name="tos" value="this.transitionController.addEventListener(TransitionEvent.TRANSITION_OUT_START, () =&gt; {&#10;&#9;$END$&#10;});" description="Add a transition out start listener" toReformat="false" toShortenFQNames="true">
+    <context>
+      <option name="JAVA_SCRIPT" value="true" />
+    </context>
+  </template>
+  <template name="toc" value="this.transitionController.addEventListener(TransitionEvent.TRANSITION_OUT_COMPLETE, () =&gt; {&#10;&#9;$END$&#10;});" description="Add a transition out complete listener" toReformat="false" toShortenFQNames="true">
+    <context>
+      <option name="JAVA_SCRIPT" value="true" />
+    </context>
+  </template>
+  <template name="gc" value="this.getChild('$END$');" description="Get a child component" toReformat="false" toShortenFQNames="true">
+    <context>
+      <option name="JAVA_SCRIPT" value="true" />
+    </context>
+  </template>
+  <template name="insub" value="this.transitionInTimeline.add(this.getSubTimeline('$END$'));" description="Add a transition in subtimeline" toReformat="false" toShortenFQNames="true">
+    <context>
+      <option name="JAVA_SCRIPT" value="true" />
+    </context>
+  </template>
+  <template name="outsub" value="this.transitionOutTimeline.add(this.getSubTimeline('$END$'));" description="Add a transition out subtimeline" toReformat="false" toShortenFQNames="true">
+    <context>
+      <option name="JAVA_SCRIPT" value="true" />
+    </context>
+  </template>
+  <template name="gst" value="this.getSubTimeline('$END$')" description="Get a subtimeline" toReformat="false" toShortenFQNames="true">
+    <context>
+      <option name="JAVA_SCRIPT" value="true" />
+    </context>
+  </template>
+  <template name="gstd" value="this.getSubTimelineDuration('$END$')" description="Get a subtimeline  duration" toReformat="false" toShortenFQNames="true">
+    <context>
+      <option name="JAVA_SCRIPT" value="true" />
+    </context>
+  </template>
+</templateSet>
