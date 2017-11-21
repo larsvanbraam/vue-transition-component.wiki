@@ -10,3 +10,4 @@
 4. [Creating a TransitionComponent](https://github.com/larsvanbraam/vue-transition-component/wiki/Creating-a-TransitionComponent)
 5. [Nesting Timelines](https://github.com/larsvanbraam/vue-transition-component/wiki/Nesting-timelines)
 6. [Accessing Child Components](https://github.com/larsvanbraam/vue-transition-component/wiki/Accessing-child-components)
+7 [Listening to transition events](https://github.com/larsvanbraam/vue-transition-component/wiki/Listening-to-transition-events)
