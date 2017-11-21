@@ -12,3 +12,4 @@
 6. [Accessing child components](https://github.com/larsvanbraam/vue-transition-component/wiki/Accessing-child-components)
 7. [Listening to transition events](https://github.com/larsvanbraam/vue-transition-component/wiki/Listening-to-transition-events)
 8. [Hijacking flows](https://github.com/larsvanbraam/vue-transition-component/wiki/Hijacking-flows)
+9. [Webstorm configuration](https://github.com/larsvanbraam/vue-transition-component/wiki/Webstorm-configuration)
