@@ -1,6 +1,6 @@
 When you are working with page transitions you might want to hijack a flow before the transitionIn is executed, this could be usefull for when you want to create a global preloader or a page specific preloader. 
 
-### App level hijacking
+# App level hijacking
 To hijack the entire site on `App.js` level you can use the hijack method from the FlowManager to hijack all page navigation. It will return a promise with one parameter that can be triggered to release the hijack.
 
 ```javascript
@@ -13,7 +13,7 @@ created() {
 },
 ```
 
-### Page level hijacking
+# Page level hijacking
 To hijack a page transition on page level you can call the hijackTransitionIn method, this method will also return a promise with one parameter that can be triggered to release the hijack.
 
 ```javascript
