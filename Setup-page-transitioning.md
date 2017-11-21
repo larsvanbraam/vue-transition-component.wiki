@@ -1,4 +1,4 @@
-Since pages are components as well we can also use this transition functionality to apply fancy animations on pages. To make this possible we have the FlowManager. The FlowManager handles the flow between two pages. The code uses the [javascript hook of the transition component](https://vuejs.org/v2/guide/transitions.html#JavaScript-Hooks). Make sure to update the `App.vue` and the `App.js` file to use the FlowManager. After you've done that make sure you set the componentId on the route object, you can find this file in the `routes.js`
+Since pages are components as well we can also use this transition functionality to apply fancy animations on pages. To make this possible we have the FlowManager. The FlowManager handles the flow between two pages. The code uses the [javascript hook of the transition component](https://vuejs.org/v2/guide/transitions.html#JavaScript-Hooks). 
 
 # Manual setup
 
@@ -62,7 +62,22 @@ export default [
     props: { [COMPONENT_ID]: PageNames.HOME },
   },
 ];
+```
 
+## Bootstrap.js
+Make sure you update the bootstrap file, since we want the App component to also include the get child functionality we need to provide a componentId. You can do this by modifying the render method.
+
+```javascript
+import { COMPONENT_ID } from 'vue-transition-component';
+
+...
+// Init new vue app
+const app = new Vue({
+  router,
+  store,
+  render: createElement => createElement(App, { props: { [COMPONENT_ID]: 'app' } }),
+});
+...
 ```
 
 # Automated setup
