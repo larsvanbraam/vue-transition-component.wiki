@@ -4,10 +4,11 @@
 
 ## Table of contents
 
-1. [Provided Mixins](https://github.com/larsvanbraam/vue-transition-component/wiki/Provided-mixins)
-2. [Provided Utils](https://github.com/larsvanbraam/vue-transition-component/wiki/Provided-utils)
+1. [Provided mixins](https://github.com/larsvanbraam/vue-transition-component/wiki/Provided-mixins)
+2. [Provided utils](https://github.com/larsvanbraam/vue-transition-component/wiki/Provided-utils)
 3. [Setup page transitioning](https://github.com/larsvanbraam/vue-transition-component/wiki/Setup-page-transitioning)
-4. [Creating a TransitionComponent](https://github.com/larsvanbraam/vue-transition-component/wiki/Creating-a-TransitionComponent)
-5. [Nesting Timelines](https://github.com/larsvanbraam/vue-transition-component/wiki/Nesting-timelines)
-6. [Accessing Child Components](https://github.com/larsvanbraam/vue-transition-component/wiki/Accessing-child-components)
+4. [Creating a transitionComponent](https://github.com/larsvanbraam/vue-transition-component/wiki/Creating-a-TransitionComponent)
+5. [Nesting timelines](https://github.com/larsvanbraam/vue-transition-component/wiki/Nesting-timelines)
+6. [Accessing child components](https://github.com/larsvanbraam/vue-transition-component/wiki/Accessing-child-components)
 7. [Listening to transition events](https://github.com/larsvanbraam/vue-transition-component/wiki/Listening-to-transition-events)
+8. [Hijacking flows](https://github.com/larsvanbraam/vue-transition-component/wiki/Hijacking-flows)
