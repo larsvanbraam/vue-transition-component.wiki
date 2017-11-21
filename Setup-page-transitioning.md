@@ -1,0 +1,58 @@
+Since pages are components as well we can also use this transition functionality to apply fancy animations on pages. To make this possible we have the FlowManager. The FlowManager handles the flow between two pages. The code uses the [javascript hook of the transition component](https://vuejs.org/v2/guide/transitions.html#JavaScript-Hooks). Make sure to update the `App.vue` and the `App.js` file to use the FlowManager. After you've done that make sure you set the componentId on the route object, you can find this file in the `routes.js`
+
+# Manual setup
+## App.vue
+Modify the `src/App/App.vue` file so the router view is wrapped inside of a transition component this will make sure the transition out flows of pages are triggered.
+
+```html
+...
+<transition @leave="onLeave" v-bind:css="false">
+	<router-view></router-view>
+</transition>
+...
+```
+
+## App.js
+Modify the `src/App/App.js` file so the `onLeave` method is defined and triggers the FlowManager
+
+```js
+import { FlowManager, AbstractRegistrableComponent } from 'vue-transition-component';
+
+export default {
+  name: 'App',
+  extends: AbstractRegistrableComponent,
+  methods: {
+    onLeave(element, done) {
+      FlowManager.transitionOut.then(() => FlowManager.done()).then(done);
+    },
+  },
+};
+
+```
+
+## Routes.js
+Modify the `src/router/routes.js` file so the `HomePage` has a componentId, make sure you do this for all your future pages.
+
+```js
+import { COMPONENT_ID } from 'vue-transition-component';
+import HomePage from 'page/HomePage';
+import PagePaths from 'data/enum/PagePaths';
+import PageNames from 'data/enum/PageNames';
+
+export default [
+  {
+    path: PagePaths.HOME,
+    component: HomePage,
+    name: PageNames.HOME,
+    props: { [COMPONENT_ID]: PageNames.HOME },
+  },
+];
+
+```
+
+# Automated setup
+For those who do not care about the steps to setup the project you can run the convert script to do this for you! Make sure you are in the root of a clean vue-skeleton project and run the following command:
+
+```sh
+node ./node_modules/vue-transition-component/tool/convert.js
+```
