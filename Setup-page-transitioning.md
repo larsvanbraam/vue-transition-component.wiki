@@ -1,6 +1,21 @@
 Since pages are components as well we can also use this transition functionality to apply fancy animations on pages. To make this possible we have the FlowManager. The FlowManager handles the flow between two pages. The code uses the [javascript hook of the transition component](https://vuejs.org/v2/guide/transitions.html#JavaScript-Hooks). Make sure to update the `App.vue` and the `App.js` file to use the FlowManager. After you've done that make sure you set the componentId on the route object, you can find this file in the `routes.js`
 
 # Manual setup
+
+## Setup the seng-generator
+
+Nobody likes typing the same code over and over again, to automatically generate code you can use the seng-generator. This generator uses templates to output code, the vue-transition-component module includes custom templates that can be used for generating transition-pages, transition-components and registrable-components. To add these templates to the seng-generator you run the following command in the root of your project:
+
+```sh
+sg init
+```
+
+This wil let you modify the default configuration of the seng-generator, in our case we want to modify the **template path**. When it comes up you should modify it to be the following:
+
+```sh
+./template,./node_modules/vue-transition-component/template
+```
+
 ## App.vue
 Modify the `src/App/App.vue` file so the router view is wrapped inside of a transition component this will make sure the transition out flows of pages are triggered.
 
