@@ -7,4 +7,5 @@
 1. [Provided Mixins](https://github.com/larsvanbraam/vue-transition-component/wiki/Provided-mixins)
 2. [Provided Utils](https://github.com/larsvanbraam/vue-transition-component/wiki/Provided-utils)
 3. [Setup page transitioning](https://github.com/larsvanbraam/vue-transition-component/wiki/Setup-page-transitioning)
-3. [Creating a TransitionComponent](https://github.com/larsvanbraam/vue-transition-component/wiki/Creating-a-TransitionComponent)
+4. [Creating a TransitionComponent](https://github.com/larsvanbraam/vue-transition-component/wiki/Creating-a-TransitionComponent)
+5. [Nesting Timelines](https://github.com/larsvanbraam/vue-transition-component/wiki/Nesting-timelines)
