@@ -9,28 +9,41 @@ After extending this mixin a couple of methods are added to your component, you 
 ### getChild
 - Description: *This method retrieves a child component within your component based on the componentId that's provided when registring it.*
 - Parameters
-	- `componentId` 
-		- type: `string` 
-		- required: *true* 
-	- `componentType`
-		- type: `ComponentType`
-		- required: *false* 
-		- description: *To avoid issues you should provide the type of component you are requesting*
+  - `componentId` 
+    - type: `string` 
+    - required: *true* 
+  - `componentType`
+    - type: `ComponentType`
+    - required: *false* 
+    - description: *To avoid issues you should provide the type of component you are requesting*
 - Returns 
-	- `IAbstractRegistrableComponent | IAbstractTransitionComponent | IAbstractPageComponent`
+    - `IAbstractRegistrableComponent | IAbstractTransitionComponent | IAbstractPageComponent`
 
 ### hasChild
 - Description: *This method checks if a child component exists*
 - Parameters
-	- `componentId`
-		- type: `string`
-		- required: *true*
-	- `componentType`
-		- type: `ComponentType`
-		- required: *false*
-		- description: *To avoid issues you should provide the type of component you are requesting*
+  - `componentId`
+    - type: `string`
+    - required: *true*
+  - `componentType`
+    - type: `ComponentType`
+    - required: *false*
+    - description: *To avoid issues you should provide the type of component you are requesting*
 - Returns
-	- `boolean`
+  - `boolean`
+
+### updateRegistrableComponents
+- Description: *This method allows for loading of more async components, use the callback to do your aysnc code and call the release method when you are done, the resolve method will be triggered when the new registrable component are ready*
+- Parameters
+  - `callback`
+    - type: `function`
+    - parameters:
+      - `release`
+        - type: `function`
+        - required: *true*
+  - required: *true*
+- Returns
+  - `Promise`
 
 # AbstractTransitionComponent
 This component extends the AbstractRegistrableCompponent and is the component that allows you to trigger transition in methods on your component. It also contains the TransitionController that contains the GreenSock timelines.
